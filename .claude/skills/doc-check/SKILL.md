@@ -1,7 +1,11 @@
+---
+name: doc-check
+description: "Compare the branch with the documentation checklist and report what is missing. Changes nothing."
+---
 Check that mandatory documentation was updated for the changes on this branch.
 
 Run this before committing / opening a PR. It verifies the "Documentation Update" checklist from
-CLAUDE.md against the actual diff and reports what is missing — it does not commit anything.
+`AGENTS.md` against the actual diff and reports what is missing — it does not commit anything.
 
 Steps:
 
@@ -21,15 +25,15 @@ Steps:
    - **Room schema changed?** (`@Entity`, `@Database`) → version bumped, a hand-written `Migration`
      added (never `fallbackToDestructiveMigration` — guest tasks live only on-device), the exported
      `app/schemas/<n>.json` committed, and a `MigrationTestHelper` test covering the upgrade.
-   - **New permission / manifest change?** → reflected in `CLAUDE.md`.
-   - **Setup / commands / SDK / versions changed?** → `CLAUDE.md` (Structure / Development)
+   - **New permission / manifest change?** → reflected in `docs/agents/structure.md`.
+   - **Setup / commands / SDK / versions changed?** → `docs/agents/development.md`, and the Commands block of `AGENTS.md`
      and, for backend run steps, `backend/README.md`.
    - **New module, package or architectural decision worth remembering?** → Structure section of
-     `CLAUDE.md` updated, and the decision recorded in `docs/arquitectura.md`.
+     `docs/agents/structure.md` updated, and the decision recorded in `docs/arquitectura.md`.
    - **Tutorial lesson** → applies **only if** the spec's `Tutorial:` field asked for one. If so:
      `tutorial/NN-*.md` exists and its status is ✅ in both `tutorial/README.md` and
      `docs/conceptos-pendientes.md`. If the spec said **no** (or there is no spec), report ➖ — a
-     missing lesson is NOT a finding. The tutorial track is optional; see CLAUDE.md.
+     missing lesson is NOT a finding. The tutorial track is optional; see `docs/agents/tutorial-track.md`.
 4. Also sanity-check the **Definition of Done** items that leave a trace in the diff: tests added or
    updated for changed logic, and strings added to BOTH `res/values/strings.xml` (Spanish base) and
    `res/values-en/strings.xml`.

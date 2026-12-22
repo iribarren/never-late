@@ -1,0 +1,17 @@
+{
+  "bootstrap_version": "aaea626",
+  "tier": "ads",
+  "stack": "android",
+  "installed": "2026-12-22",
+  "files": {
+    ".claude/skills/doc-check/SKILL.md": "",
+    ".claude/skills/release-readiness/SKILL.md": "8f42f7bb4e9f7d936210090c6e7fa70067a0dc3d3f7c8f4b72070a0bc4f803b3",
+    ".githooks/pre-commit": "b994c7a4f490eb10ec427c3a34d9f4d34f5dd5f7d39bbe3bf7894dfeef7f8c6a",
+    ".githooks/pre-push": "bc9cbd17ea2121eac132675fc4f5ec3108e5071d2e8a2e6ffbdedf062ad34e76",
+    "AGENTS.md": "",
+    "CLAUDE.md": "",
+    "docs/third-party.md": "ca2e4e94f5e39c421b99164e7b959b8bbbc4710086c29f21c89735c7f56acdec",
+    "odd/tasks/_template.md": "1928cf2a5b4931510b6e7437b924e7e5aa1e8a29135ac8fcb795f8463306c968",
+    "scripts/gate.sh": "c04a8aca464c4659d050c9f568222bf524236d7e36564cdd67f2e111653d9e4c"
+  }
+}

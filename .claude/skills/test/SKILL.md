@@ -1,3 +1,7 @@
+---
+name: test
+description: "Write or extend the tests of the recent change, then run them scoped."
+---
 Write or expand tests for: $ARGUMENTS
 
 Use this after implementing or changing behaviour, to satisfy the test-coverage reminder emitted
@@ -15,7 +19,7 @@ by the `check-tests` Stop hook.
    timeout 600 ./gradlew :app:testDebugUnitTest --console=plain
    ```
 
-   Do not run it while the subagent is still working — see **Build & test execution** in CLAUDE.md.
+   Do not run it while the subagent is still working — see **Build and test execution** in `AGENTS.md`.
    If tests fail, report the failure output; do not claim success unless the suite is green.
 
 Start by determining the scope of the change now.

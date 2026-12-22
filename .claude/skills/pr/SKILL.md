@@ -1,3 +1,8 @@
+---
+name: pr
+description: "Open a pull request from the current branch to master."
+disable-model-invocation: true
+---
 Create a Pull Request from the current branch to master.
 
 Steps:
