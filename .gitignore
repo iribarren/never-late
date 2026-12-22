@@ -30,3 +30,14 @@ Thumbs.db
 # Claude Code agent scratch-memory (per-developer/per-tool state, not shared knowledge —
 # durable facts belong in CLAUDE.md / docs / tutorial instead)
 .claude/agent-memory/
+
+# Added by claude-bootstrap
+.atl/
+.claude/settings.local.json
+.env.local
+*.pem
+*.key
+*.jks
+*.p12
+keystore.properties
+service-account*.json
