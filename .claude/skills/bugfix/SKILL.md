@@ -1,6 +1,10 @@
+---
+name: bugfix
+description: "Bug fix workflow: diagnose, bugfix branch, regression test, fix."
+---
 Start the bug fix workflow for: $ARGUMENTS
 
-Follow the Mandatory Workflow for bug fixes defined in CLAUDE.md:
+Follow the bug fix workflow in `AGENTS.md` (full text: `docs/agents/workflow.md`):
 
 1. Investigate and reproduce the bug described: $ARGUMENTS
 2. Create a `bugfix/<name>` branch from `master` in the appropriate repo

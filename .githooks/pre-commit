@@ -1,0 +1,12 @@
+#!/bin/sh
+# Refuses a commit on the default branch. Skip once with: git commit --no-verify
+git rev-parse -q --verify HEAD >/dev/null 2>&1 || exit 0      # the first commit of a repository
+branch=$(git symbolic-ref --short -q HEAD || true)
+case "$branch" in
+  main|master)
+    echo "pre-commit: commits on '$branch' are refused. Create a branch first (git switch -c type/name)." >&2
+    echo "            To commit here once, use --no-verify." >&2
+    exit 1
+    ;;
+esac
+exit 0
